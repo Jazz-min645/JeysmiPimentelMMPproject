@@ -1,0 +1,79 @@
+body {background-color:palegoldenrod;}
+
+@font-face {
+    font-family:montez;
+    src: url(fonts/Montez-Regular.ttf);
+}
+
+@font-face {
+    font-family:abel;
+    src: url(fonts/abel-regular.ttf);
+}
+
+#container{width:900px;
+           margin:auto;}
+
+titl {
+  font-size: 30px;
+}
+
+h1 {
+  font-size: 40px;
+}
+
+h2 {
+  font-size: 40px;
+}
+
+h3 {
+  font-size: 40px;
+}
+
+p {
+  font-size: 40px;
+}
+           
+titl {background-color:#86baa1;
+        color:#a0e8af;
+         font-family:'montez'}
+
+h1 {background-color: #86baa1;
+     color:#a0e8af;
+      font-family:'montez'}
+
+    h2 {background-color:#86baa1;
+          color:#a0e8af;
+           font-family:'montez'}
+
+     h3 {background-color: #86baa1;
+          color:#a0e8af;
+           font-family:'montez'}
+
+ol {background-color:#cbdfbd;
+      color:#a0e8af;
+    font-family:sans-serif;
+}
+
+p {background-color:#86baa1;
+    color:#a0e8af;
+     font-family:'montez'}
+
+a:link {
+    color:#14453d;
+}
+
+/* a unvisited link */
+a:visited {
+    color:#5b9279;
+}
+
+/* mouse over link */
+a:hover {
+    color:#3ab795;
+}
+
+/* selected link */
+a:active {
+    color:#a5be00;
+}
+
